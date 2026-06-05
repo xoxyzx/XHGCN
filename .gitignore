@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.log
+*.csv
+seed_logs/
+output/
+checkpoints/
+*_backup.py
+.DS_Store
