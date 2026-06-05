@@ -108,5 +108,5 @@ python train.py \
 | `--cl_weight` | 0.05 | Contrastive loss weight |
 | `--K_main` | 0.01 | Main curvature |
 | `--K_cl` | 1.0 | Contrastive curvature |
-| `--seed` | 89 | Random seed |
+| `--seed` | 2023 | Random seed |
 | `--layer_type` | `origin` | GNN layer type: `origin`, `hat` |

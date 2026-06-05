@@ -20,7 +20,7 @@ def parse_args():
     p.add_argument("--dataset_name", choices=["Twibot-20", "Twibot-22", "MGTAB"], default="Twibot-20")
     p.add_argument("--data_root", default="/root/DATA")
     p.add_argument("--device", default="cuda")
-    p.add_argument("--seed", type=int, default=89)
+    p.add_argument("--seed", type=int, default=2023)
     p.add_argument("--epochs", type=int, default=30)
     p.add_argument("--patience", type=int, default=10)
     p.add_argument("--batch_size", type=int, default=64)
